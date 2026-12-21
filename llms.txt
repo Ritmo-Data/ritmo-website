@@ -1,0 +1,34 @@
+# Ritmo
+
+> Ritmo is a Windows app for kart and race car telemetry analysis. It opens data logger and sim files and shows where a driver loses time, corner by corner, and what to change. 14-day free trial with every feature, no card needed.
+
+- Website: https://ritmo-data.com/
+- Download and release notes: https://github.com/Ritmo-Data/ritmo-releases/releases
+- Support: support@ritmo-data.com
+
+## What it opens
+
+AiM (.xrk, .xrz, .hrz), MoTeC (.ld), iRacing (.ibt), RaceBox, Alfano (.zip export), Starlane, Unipro, Racelogic VBOX, GPX tracks and GoPro onboard video. AiM MyChron gauges can also be synced over Wi-Fi.
+
+## Main features
+
+- Telemetry traces: best lap against theoretical best, track map, friction circle, lap list
+- Corner Focus: entry, minimum, apex and exit speed through each corner
+- Head-to-Head: two drivers or sessions compared on one lap distance
+- Onboard: data and a ghost of the faster lap drawn over onboard video, with export for YouTube and social video
+- Performance Engineer: a written debrief of a session
+- Engine Analysis: power and torque curves estimated from session data
+- Data Vault: sessions stored encrypted on the user's PC; works offline at the track
+
+## Pricing
+
+- Free trial: 14 days, every feature
+- Ritmo Pro Monthly: $9.95 per month
+- Ritmo Pro Annual: $99.95 per year
+
+## Pages
+
+- [Home](https://ritmo-data.com/)
+- [Privacy Policy](https://ritmo-data.com/privacy.html)
+- [EULA](https://ritmo-data.com/eula.html)
+- [Refund Policy](https://ritmo-data.com/refund-policy.html)
