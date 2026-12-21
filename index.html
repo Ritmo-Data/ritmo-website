@@ -3,15 +3,169 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ritmo — Driver performance data for karts and race cars</title>
-<meta name="description" content="Ritmo is a Windows app that turns your data logger's files into clear answers: where you lose time, corner by corner, and what to change. AiM, MoTeC, iRacing, RaceBox, Alfano and more.">
+<title>Ritmo — Kart and race car telemetry analysis software for Windows</title>
+<meta name="description" content="Kart and race car telemetry analysis for Windows. Ritmo shows where you lose time, corner by corner. Works with AiM MyChron, MoTeC, iRacing, RaceBox and Alfano.">
 <meta property="og:title" content="Ritmo — Find the time.">
 <meta property="og:description" content="Driver performance data for karts and race cars. 14-day free trial.">
 <meta property="og:url" content="https://ritmo-data.com/">
-<meta property="og:image" content="https://ritmo-data.com/images/telemetry.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ritmo">
+<meta property="og:image" content="https://ritmo-data.com/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ritmo telemetry screen comparing a kart's best lap with its theoretical best">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ritmo — Find the time.">
+<meta name="twitter:description" content="Driver performance data for karts and race cars. 14-day free trial.">
+<meta name="twitter:image" content="https://ritmo-data.com/images/og-image.jpg">
 <link rel="canonical" href="https://ritmo-data.com/">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="preload" as="image" type="image/webp" href="images/telemetry-1200.webp" imagesrcset="images/telemetry-1200.webp 1200w, images/telemetry-2400.webp 2400w" imagesizes="(max-width: 1180px) 100vw, 1136px" fetchpriority="high">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ritmo-data.com/#org",
+   "name": "Ritmo Data",
+   "url": "https://ritmo-data.com/",
+   "logo": "https://ritmo-data.com/images/favicon.png",
+   "email": "support@ritmo-data.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ritmo-data.com/#site",
+   "url": "https://ritmo-data.com/",
+   "name": "Ritmo",
+   "publisher": {
+    "@id": "https://ritmo-data.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Ritmo",
+   "applicationCategory": "SportsApplication",
+   "applicationSubCategory": "Motorsport telemetry analysis",
+   "operatingSystem": "Windows",
+   "softwareVersion": "7.3",
+   "url": "https://ritmo-data.com/",
+   "downloadUrl": "https://github.com/Ritmo-Data/ritmo-releases/releases",
+   "image": "https://ritmo-data.com/images/og-image.jpg",
+   "screenshot": [
+    "https://ritmo-data.com/images/telemetry-1200.webp",
+    "https://ritmo-data.com/images/corner-focus-1200.webp",
+    "https://ritmo-data.com/images/onboard-1200.webp",
+    "https://ritmo-data.com/images/head-to-head-1200.webp",
+    "https://ritmo-data.com/images/engine-1200.webp"
+   ],
+   "description": "Telemetry analysis for karts and race cars. Opens AiM, MoTeC, iRacing, RaceBox, Alfano, Starlane, Unipro, VBOX, GPX and GoPro files and shows where you lose time, corner by corner.",
+   "publisher": {
+    "@id": "https://ritmo-data.com/#org"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Free trial (14 days)",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Ritmo Pro Monthly",
+     "price": "9.95",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Ritmo Pro Annual",
+     "price": "99.95",
+     "priceCurrency": "USD"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a free trial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. 14 days with every feature unlocked, and no credit card. Enter your email when Ritmo first opens and you're in. When the trial ends, upgrade to Ritmo Pro from the License panel and your sessions carry straight over."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Windows says Smart App Control blocked Ritmo. What do I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Smart App Control is a Windows 11 security feature that blocks apps it doesn't know yet, and it can't be told to allow a single app. To install and run Ritmo, turn it off: open Start, type Smart App Control, open its settings in Windows Security and choose Off. Then run the installer again. Windows checks Ritmo each time it opens, not only when you install it, so leave Smart App Control off while you use Ritmo. On an up-to-date Windows 11 PC you can turn it back on from the same page later; on older versions, turning it back on needs a Windows reset. Questions? Email support@ritmo-data.com."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which files can Ritmo open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AiM (.xrk, .xrz, .hrz), MoTeC (.ld), iRacing (.ibt), RaceBox (.bin, .rbb, .csv), Alfano (.zip export), Starlane (.scs), Unipro (.uni), Racelogic VBOX (.vbo) and GPX (.gpx) from phones, watches and lap-timer apps. GoPro .mp4 files load into Onboard, and their built-in GPS can become a session of its own; Ritmo fetches the video tools it needs the first time you open a video."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the Performance Engineer work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ritmo measures your laps itself first: time through each corner, braking points, minimum and exit speeds, and how consistent you are. It then sends a summary of that one session to an AI model, which writes the debrief. It only runs when you ask for a report, and it needs an internet connection; everything else in Ritmo works without one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Auto-Sniff?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A switch in AiM Wi-Fi Sync. With it on, Ritmo watches for your MyChron's Wi-Fi and downloads new sessions when the gauge is in range, so they're waiting when you open the app. It only ever reads from the gauge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Ritmo work offline at the track?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. After the first activation, Ritmo opens and analyses sessions with no connection. You'll need the internet to activate, to refresh your licence from time to time, for Performance Engineer reports, satellite imagery for a new track, weather, update checks and the in-app contact form."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Ritmo on more than one PC?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A licence runs on one PC at a time. To move it, open Settings → License and choose Deactivate This PC (needs a connection), then activate on the new one. If the old PC is lost or broken, email support@ritmo-data.com and we'll free it up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will I lose my data if I update or reinstall?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your vault, licence, tracks and settings live in %LOCALAPPDATA%\\Ritmo, which the installer never touches. Ritmo tells you when a new version is out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I cancel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From Settings → License in the app. Pro stays on until the end of the period you've paid for. See our refund policy for refunds."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
 /* ── Ritmo landing page ─────────────────────────────────────────────────────
    ritmo-data.com home page (Netlify). To change a link or a price, edit the
@@ -35,6 +189,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);
   font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
+main p a,main li a,.faq a,figcaption a{text-decoration:underline;text-underline-offset:2px}
 img{max-width:100%;display:block}
 .wrap{max-width:1024px;margin:0 auto;padding:0 22px}
 .wide{max-width:1180px}
@@ -299,11 +454,11 @@ footer p{margin:14px 0 0}
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow reveal">Ritmo <span data-cfg="version">7.3</span></p>
+    <p class="eyebrow reveal">Ritmo <span data-cfg="version">7.3</span> · Telemetry analysis for karts and race cars</p>
     <h1 class="reveal">Find the <span class="grad">time.</span></h1>
     <p class="lead reveal">Ritmo turns your data logger's files into clear answers: where you're losing time, corner by corner, and what to change. Made for karts and race cars, by a racer.</p>
     <div class="ctas reveal">
-      <a class="pill btn" href="#download">Start your free trial</a>
+      <a class="pill btn" data-umami-event="cta-free-trial" href="#download">Start your free trial</a>
       <a class="more" href="#whatsnew">What's new in 7.3</a>
     </div>
     <div class="chips reveal">
@@ -315,7 +470,7 @@ footer p{margin:14px 0 0}
   </div>
   <div class="wrap wide">
     <figure class="hero-shot reveal">
-      <div class="frame" data-shot="images/telemetry.jpg" data-label="Telemetry"></div>
+      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Telemetry</b></div><div class="view"><img src="images/telemetry-1200.webp" srcset="images/telemetry-1200.webp 1200w, images/telemetry-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo telemetry screen: a kart's best lap overlaid on its theoretical best, with speed and lateral G traces, lap list and track map" fetchpriority="high" decoding="async"></div></div>
     </figure>
   </div>
   <div class="wrap">
@@ -424,11 +579,11 @@ footer p{margin:14px 0 0}
       <button role="tab" aria-selected="false" data-tab="s-h2h">Head-to-Head</button>
       <button role="tab" aria-selected="false" data-tab="s-engine">Engine</button>
     </div>
-    <div class="tabpanel" id="s-telemetry"><figure><div class="frame" data-shot="images/telemetry.jpg" data-label="Telemetry"></div><figcaption>Telemetry: your best lap against your theoretical best, with the track map, friction circle and lap list.</figcaption></figure></div>
-    <div class="tabpanel" id="s-corner" hidden><figure><div class="frame" data-shot="images/corner-focus.jpg" data-label="Corner Focus"></div><figcaption>Corner Focus: one corner up close, with entry, minimum, apex and exit speed and the traces through it.</figcaption></figure></div>
-    <div class="tabpanel" id="s-onboard" hidden><figure><div class="frame" data-shot="images/onboard.jpg" data-label="Onboard"></div><figcaption>Onboard: your speed, RPM, accel · coast · brake, G-map, track map and time against your best lap, drawn over the onboard video.</figcaption></figure></div>
-    <div class="tabpanel" id="s-h2h" hidden><figure><div class="frame" data-shot="images/head-to-head.jpg" data-label="Head-to-Head"></div><figcaption>Head-to-Head: two sessions on one lap distance, with the track coloured by who's quicker where.</figcaption></figure></div>
-    <div class="tabpanel" id="s-engine" hidden><figure><div class="frame" data-shot="images/engine.jpg" data-label="Engine Analysis"></div><figcaption>Engine Analysis: power and torque from three sessions, with peak power and the powerband for each.</figcaption></figure></div>
+    <div class="tabpanel" id="s-telemetry"><figure><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Telemetry</b></div><div class="view"><img src="images/telemetry-1200.webp" srcset="images/telemetry-1200.webp 1200w, images/telemetry-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo telemetry screen: a kart's best lap overlaid on its theoretical best, with speed and lateral G traces, lap list and track map" loading="lazy" decoding="async"></div></div><figcaption>Telemetry: your best lap against your theoretical best, with the track map, friction circle and lap list.</figcaption></figure></div>
+    <div class="tabpanel" id="s-corner" hidden><figure><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Corner Focus</b></div><div class="view"><img src="images/corner-focus-1200.webp" srcset="images/corner-focus-1200.webp 1200w, images/corner-focus-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo Corner Focus: entry, minimum, apex and exit speed through a single corner, with the traces through it" loading="lazy" decoding="async"></div></div><figcaption>Corner Focus: one corner up close, with entry, minimum, apex and exit speed and the traces through it.</figcaption></figure></div>
+    <div class="tabpanel" id="s-onboard" hidden><figure><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Onboard</b></div><div class="view"><img src="images/onboard-1200.webp" srcset="images/onboard-1200.webp 1200w, images/onboard-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo Onboard: speed, RPM, G-map, track map and time against the best lap drawn over onboard kart video" loading="lazy" decoding="async"></div></div><figcaption>Onboard: your speed, RPM, accel · coast · brake, G-map, track map and time against your best lap, drawn over the onboard video.</figcaption></figure></div>
+    <div class="tabpanel" id="s-h2h" hidden><figure><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Head-to-Head</b></div><div class="view"><img src="images/head-to-head-1200.webp" srcset="images/head-to-head-1200.webp 1200w, images/head-to-head-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo Head-to-Head: two drivers' sessions compared on one lap distance, with the track coloured by who is quicker" loading="lazy" decoding="async"></div></div><figcaption>Head-to-Head: two sessions on one lap distance, with the track coloured by who's quicker where.</figcaption></figure></div>
+    <div class="tabpanel" id="s-engine" hidden><figure><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Ritmo · Engine Analysis</b></div><div class="view"><img src="images/engine-1200.webp" srcset="images/engine-1200.webp 1200w, images/engine-2400.webp 2400w" sizes="(max-width: 1180px) 100vw, 1136px" width="2400" height="1350" alt="Ritmo Engine Analysis: power and torque curves estimated from three sessions, with peak power and powerband" loading="lazy" decoding="async"></div></div><figcaption>Engine Analysis: power and torque from three sessions, with peak power and the powerband for each.</figcaption></figure></div>
   </div>
 </section>
 
@@ -555,7 +710,7 @@ footer p{margin:14px 0 0}
           <li><svg><use href="#i-check"/></svg>All updates included</li>
           <li><svg><use href="#i-check"/></svg>Cancel any time in the app</li>
         </ul>
-        <a class="pill btn" href="#download">Start free trial</a>
+        <a class="pill btn" data-umami-event="cta-annual" href="#download">Start free trial</a>
       </div>
       <div class="plan reveal">
         <div class="kicker"></div>
@@ -567,7 +722,7 @@ footer p{margin:14px 0 0}
           <li><svg><use href="#i-check"/></svg>All updates included</li>
           <li><svg><use href="#i-check"/></svg>Cancel any time in the app</li>
         </ul>
-        <a class="pill btn ghost" href="#download">Start free trial</a>
+        <a class="pill btn ghost" data-umami-event="cta-monthly" href="#download">Start free trial</a>
       </div>
     </div>
     <p class="note center">Cancel from Settings → License in the app. Pro stays on until the end of the period you've paid for.</p>
@@ -581,8 +736,8 @@ footer p{margin:14px 0 0}
       <h2 class="reveal">Up and running in minutes.</h2>
       <p class="lead reveal">Ritmo <span data-cfg="version">7.3</span> for Windows.</p>
       <div class="ctas reveal">
-        <a class="pill btn" data-cfg-href="download" href="https://github.com/Ritmo-Data/ritmo-releases/releases/download/v7.3.0/Ritmo_Setup_v7.3.0.exe">Download for Windows</a>
-        <a class="more" data-cfg-href="notes" href="https://github.com/Ritmo-Data/ritmo-releases/releases">Release notes</a>
+        <a class="pill btn" data-umami-event="download-windows" data-cfg-href="download" href="https://github.com/Ritmo-Data/ritmo-releases/releases/download/v7.3.0/Ritmo_Setup_v7.3.0.exe">Download for Windows</a>
+        <a class="more" data-umami-event="release-notes" data-cfg-href="notes" href="https://github.com/Ritmo-Data/ritmo-releases/releases">Release notes</a>
       </div>
     </div>
     <div class="steps">
@@ -722,7 +877,7 @@ footer p{margin:14px 0 0}
     <h2 class="reveal">Your next tenth is in the data.</h2>
     <p class="lead reveal">Try Ritmo free for 14 days.</p>
     <div class="ctas reveal">
-      <a class="pill btn" href="#download">Start your free trial</a>
+      <a class="pill btn" data-umami-event="cta-free-trial" href="#download">Start your free trial</a>
       <a class="more" href="mailto:support@ritmo-data.com">Questions? Email us</a>
     </div>
   </div>
@@ -753,45 +908,18 @@ const CONFIG = {
   notes:    "https://github.com/Ritmo-Data/ritmo-releases/releases",
   monthly:  "$9.95",
   annual:   "$99.95",
+  umami:    "",          // Umami Cloud website ID; leave empty to switch analytics off
 };
+/* website analytics: cookieless Umami, loaded only when an ID is set */
+if (CONFIG.umami) {
+  const a = document.createElement("script");
+  a.defer = true; a.src = "https://cloud.umami.is/script.js";
+  a.dataset.websiteId = CONFIG.umami; a.dataset.domains = "ritmo-data.com";
+  document.head.appendChild(a);
+}
 document.querySelectorAll("[data-cfg]").forEach(el => { el.textContent = CONFIG[el.dataset.cfg]; });
 document.querySelectorAll("[data-cfg-href]").forEach(el => { el.href = CONFIG[el.dataset.cfgHref]; });
 document.getElementById("yr").textContent = new Date().getFullYear();
-
-/* screenshot frames: show images/<name>.png, or a labelled placeholder until it exists */
-function placeholder(label){
-  const lines = [];
-  const w = 1600, h = 900, top = 70, rows = 3, rh = (h - top - 60) / rows;
-  const palette = ["#0277bd", "#1d1d1f", "#1b8a3a"];
-  for (let r = 0; r < rows; r++){
-    const y0 = top + r * rh + 10, mid = y0 + rh / 2;
-    lines.push(`<rect x="300" y="${y0}" width="${w-330}" height="${rh-20}" rx="10" fill="#fff" stroke="#ececf0"/>`);
-    for (let k = 0; k < 2; k++){
-      let d = "";
-      for (let x = 0; x <= w - 360; x += 16){
-        const t = x / 90 + r * 1.7;
-        const y = mid + Math.sin(t + k * .35) * (rh * .26) + Math.sin(t * 2.3 + r) * (rh * .07) + (k ? 4 : 0);
-        d += (x ? "L" : "M") + (315 + x) + " " + y.toFixed(1);
-      }
-      lines.push(`<path d="${d}" fill="none" stroke="${k ? "#c7c7cc" : palette[r]}" stroke-width="${k ? 2 : 2.6}" stroke-linejoin="round"/>`);
-    }
-  }
-  const side = [0,1,2,3,4,5,6,7].map(i => `<rect x="30" y="${top + 12 + i * 44}" width="${i % 3 ? 190 : 230}" height="22" rx="6" fill="${i === 2 ? "#dbe8f5" : "#ececf0"}"/>`).join("");
-  const map = `<path d="M70 ${h-250} c-40 -60 10 -120 70 -110 s80 -50 120 -10 s0 90 -40 110 s-40 70 -90 60 z" fill="none" stroke="#0277bd" stroke-width="5" stroke-linecap="round" transform="translate(-10 40)"/>`;
-  const tabs = ["Telemetry","Corner Focus","Head-to-Head","Engine","Onboard"].map((t,i)=>`<rect x="${300 + i*150}" y="22" width="136" height="30" rx="15" fill="${t.startsWith(label.split(" ")[0]) ? "#1d1d1f" : "#ececf0"}"/>`).join("");
-  return `<div class="ph"><svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label} screenshot placeholder">
-      <rect width="${w}" height="${h}" fill="#fbfbfd"/><rect x="0" y="0" width="270" height="${h}" fill="#f3f4f6"/>
-      ${side}${map}${tabs}${lines.join("")}</svg><span class="tag">${label} screenshot goes here</span></div>`;
-}
-document.querySelectorAll(".frame[data-shot]").forEach(frame => {
-  const label = frame.dataset.label;
-  frame.innerHTML = `<div class="bar"><i></i><i></i><i></i><b>Ritmo · ${label}</b></div><div class="view">${placeholder(label)}</div>`;
-  const img = new Image();
-  img.alt = `Ritmo ${label}`;
-  img.decoding = "async";
-  img.onload = () => { const v = frame.querySelector(".view"); v.innerHTML = ""; v.appendChild(img); };
-  img.src = frame.dataset.shot;
-});
 
 /* Netlify contact form: post in place, then show the thank-you */
 function handleFormSubmit(e) {

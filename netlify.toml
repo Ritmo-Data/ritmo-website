@@ -1,2 +1,26 @@
 [build]
   publish = "."
+
+# Security headers (Lighthouse "Best Practices" / trust and safety)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Cross-Origin-Opener-Policy = "same-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Screenshots change rarely; let browsers keep them for a week
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# One shareable download link for forums and social posts: ritmo-data.com/download
+[[redirects]]
+  from = "/download"
+  to = "/#download"
+  status = 302
